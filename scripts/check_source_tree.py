@@ -4,7 +4,7 @@ import re
 import subprocess
 import sys
 
-ALLOWED = {".gitignore", "README.md", "AGENTS.md", "docs/architecture.md", "docs/sources.md",
+ALLOWED = {".gitignore", "README.md", "AGENTS.md", "PIPELINE.md", "docs/architecture.md", "docs/sources.md",
            "spark_nemotron_lightning/__init__.py", "spark_nemotron_lightning/__main__.py",
            "spark_nemotron_lightning/reference.py", "tests/test_reference.py", "tests/test_cli.py",
            "tests/test_source_tree.py", "tests/test_sm121_preflight.py", "tests/sm121_fp4_verify.py",
