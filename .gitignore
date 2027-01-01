@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+build/
+dist/
+*.safetensors
+*.gguf
+*.pt
+*.pth
+*.bin
+*.cubin
+*.so
+*.log
+.env
+weights/
+models/
+results/
