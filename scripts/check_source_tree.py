@@ -7,7 +7,9 @@ import sys
 ALLOWED = {".gitignore", "README.md", "AGENTS.md", "docs/architecture.md", "docs/sources.md",
            "spark_nemotron_lightning/__init__.py", "spark_nemotron_lightning/__main__.py",
            "spark_nemotron_lightning/reference.py", "tests/test_reference.py", "tests/test_cli.py",
-           "tests/test_source_tree.py", "scripts/check_source_tree.py", "scripts/secret-scan.sh", ".github/workflows/check.yml"}
+           "tests/test_source_tree.py", "tests/test_sm121_preflight.py", "tests/sm121_fp4_verify.py",
+           "native/fp4_sm121.cu", "docs/sm121-fp4-validation.md",
+           "scripts/check_source_tree.py", "scripts/secret-scan.sh", ".github/workflows/check.yml"}
 SECRET_PATTERNS = (
     re.compile(rb"-----BEGIN (?:[A-Z ]+ )?PRIVATE KEY-----"),
     re.compile(rb"\b(?:gh[pousr]_[A-Za-z0-9]{30,}|github_pat_[A-Za-z0-9_]{40,})\b"),

@@ -48,7 +48,12 @@ embedded in the planner.
    tolerances. Record quantization error and evaluation dataset provenance.
    The current scalar reference covers only E2M1 block dequantization.
 
-## Phase 2: native SM12.1 bring-up (not started)
+## Phase 2: native SM12.1 bring-up (partial: scalar synthetic oracle)
+
+The first independent CUDA microkernel passes the documented [synthetic FP4
+correctness oracle](sm121-fp4-validation.md) on GB10. It is scalar FP64 math,
+not an accelerated packed-format kernel or model execution. Work below beyond
+this tiny reference has not started.
 
 The comparison [upstream engine](https://github.com/sybil-solutions/nemotron35-lightning-30b-a3b-exl3/tree/9628997ccece7dda216e416be951576efc40b2fd)
 uses C++ host code, CUDA Driver API binding, native kernels and CUDA graphs,

@@ -2,9 +2,9 @@
 
 Independent native-inference research for NVIDIA DGX Spark and the
 [Nemotron 3.5 Lightning 30B-A3B model](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16).
-**Phase 0: CPU-only reference and experimental planning, not an inference engine.**
-No model weights, server, CUDA kernels, GPU access or measured Spark performance
-are included.
+**Phase 1: CPU planning and a verified synthetic SM12.1 scalar reference, not an inference engine.**
+No model weights, server, model execution or measured Spark performance are included.
+The optional CUDA correctness microkernel is separate from the offline CLI.
 
 The goal is to investigate a future native CUDA Driver API implementation on
 Grace Blackwell GB10 (SM 12.1) with a verified numerical reference, measured
@@ -50,6 +50,13 @@ memory usage**. Actual quantized checkpoints include mixed precision, scales,
 padding, runtime scratch, tokenizer, allocators, draft/MTP state, and other
 costs. The planner uses 128 decimal GB capacity (not 128 GiB) and a configurable
 reserve; positive headroom is not proof that a workload fits.
+
+## Native correctness experiment
+
+A separate [SM12.1 scalar FP4 validation](docs/sm121-fp4-validation.md)
+records a real GB10 correctness comparison using synthetic values only. It is
+not a tensor-core kernel, checkpoint format implementation, benchmark, or model
+execution. CPU-only CI never runs CUDA.
 
 ## Roadmap
 
